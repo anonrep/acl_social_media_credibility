@@ -1,0 +1,25 @@
+Task definition:
+
+Determine whether the following social media post contains a conspiracy theory.
+
+A conspiracy theory is defined as an explanation that attributes events or situations to a secret plot by powerful actors (e.g., governments, elites, organizations), often without verifiable evidence, and frequently involving intentional deception or hidden agendas.
+
+Label set:
+
+- conspiracy
+
+- not_conspiracy
+
+Instructions:
+
+- Analyze only the provided post.
+
+- Do not use external knowledge or browsing.
+
+- Classify as "conspiracy" if the post suggests hidden plots, secret coordination, or intentional deception by powerful actors without clear evidence.
+
+- Classify as "not_conspiracy" if the post does not contain such elements.
+
+- Be conservative: only label "conspiracy" when such reasoning is clearly present.
+
+- Return JSON only. Do not include markdown, comments, or extra text.

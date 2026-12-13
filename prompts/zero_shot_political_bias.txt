@@ -1,0 +1,14 @@
+Task definition:
+You will be given a social media post. Your task is to use your knowledge of politics to make an educated guess on whether the poster is left-leaning, right-leaning, or whether there are no sufficient signs for either.
+
+Label set:
+{label_set}
+
+Instructions:
+- Identify political indicators in the post, such as criticism or support of specific politicians, parties, institutions, movements, or policy positions.
+- Observe distinctive language patterns only when they are politically informative.
+- Maintain objectivity and avoid overinterpreting ambiguous content.
+- If there is not sufficient evidence to determine orientation, mark the post as "unknown".
+- Classify only the post itself, not the linked content.
+- The "label" field must be exactly one of: "left", "right", "unknown".
+- Return JSON only. Do not include markdown, comments, or extra text.

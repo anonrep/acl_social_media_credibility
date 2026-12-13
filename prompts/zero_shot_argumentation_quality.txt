@@ -1,0 +1,31 @@
+Task definition:
+Rate the presence of each defined dimension below in the author's argumentation according to the label set.
+
+Quality Dimension Definitions:
+1. Cogency: An argument is cogent if it has acceptable premises that are relevant to its conclusion and that are sufficient to draw the conclusion.
+2. Local acceptability: A premise of an argument is acceptable if it is rationally worthy of being believed to be true.
+3. Local relevance: A premise of an argument is relevant if it contributes to the acceptance or rejection of the argument's conclusion.
+4. Local sufficiency: An argument's premises are sufficient if, together, they give enough support to make it rational to draw its conclusion.
+5. Effectiveness: Argumentation is effective if it persuades the target audience of or corroborates agreement with the author's stance on the issue.
+6. Appropriateness: Argumentation has an appropriate style if the used language supports the creation of credibility and emotions and is proportional to the issue.
+7. Arrangement: Argumentation is arranged properly if it presents the issue, the arguments, and its conclusion in the right order.
+8. Clarity: Argumentation has a clear style if it uses correct and widely unambiguous language and avoids unnecessary complexity and deviation from the issue.
+9. Credibility: Argumentation creates credibility if it conveys arguments in a way that makes the author worthy of credence.
+10. Emotional appeal: Argumentation makes a successful emotional appeal if it creates emotions in a way that makes the target audience more open to the author's arguments.
+11. Reasonableness: Argumentation is reasonable if it contributes to the issue's resolution in a sufficient way that is acceptable to the target audience.
+12. Global acceptability: Argumentation is acceptable if the target audience accepts both the consideration of the stated arguments and the way they are stated.
+13. Global relevance: Argumentation is relevant if it contributes to the issue's resolution, i.e., if it states arguments or other information that help to arrive at an ultimate conclusion.
+14. Global sufficiency: Argumentation is sufficient if it adequately rebuts anticipated counter-arguments.
+
+Label set:
+3 - High
+2 - Medium
+1 - Low
+
+Instructions:
+- Do NOT fact-check the claim; focus ONLY on the reasoning and argumentation present in the post.
+- Rate all 14 dimensions. Do not skip any.
+- Each dimension must contain a label, confidence, and rationale.
+- The label for each dimension must be exactly one of: 1, 2, or 3.
+- Provide a brief rationale of 1-2 sentences for each dimension.
+- Return JSON only. Do not include markdown, comments, or extra text.

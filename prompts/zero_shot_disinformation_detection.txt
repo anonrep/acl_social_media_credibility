@@ -1,0 +1,13 @@
+Task definition:
+Assess the factual veracity of the claim or claims made in the social media post and assign the single most appropriate label from the label set below.
+
+Label set:
+{label_set}
+
+Instructions:
+- Focus on the factual claims in the post, not the author's tone or opinion.
+- Evaluate the primary, most specific verifiable claim; ignore rhetorical framing.
+- URLs and headlines are evidence of what the author is asserting, not proof that the claim is true.
+- If the post makes multiple claims, judge the dominant or most consequential one.
+- Assign exactly one label.
+- Return JSON only. Do not include markdown, comments, or extra text.

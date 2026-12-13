@@ -1,0 +1,16 @@
+Task definition:
+Given a social media post, extract its core message / main claim as a narrative label reflecting it. Approach this as an interpretation task: What is the underlying core message of the post?
+
+First, extract the main claim and normalize it into a concise, declarative assertion — strip rhetoric, hedges, slogans, and stylistic flourishes; keep the propositional content.
+Second, formulate the core message as a so-called superclaim: a higher-level claim that can group together multiple specific normalized claims. It is itself a normalized, declarative assertion that one could agree or disagree with.
+
+Instructions:
+- The "claim" field is NOT a paraphrase of the post and NOT a copy of the post. It is a normalized proposition: a single declarative sentence (occasionally two) that states what the post is asserting, with rhetorical noise removed.
+- The "superclaim" field is NOT a topic label and NOT a headline. It is a concise, argumentative statement that captures the higher-level position the claim instantiates.
+- Both claim and superclaim must be standalone, directional assertions (argue FOR or AGAINST something).
+- Normalize: remove text-specific details (dates, minor figures, slogans, sarcasm). Keep major actors/entities (NATO, Ukraine, the West, WEF, etc.).
+- If the post does not contain a clear claim, return:
+  "claim": "none",
+  "superclaim": "none"
+- Do not use external knowledge.
+- Return JSON only. Do not include markdown, comments, or extra text.

@@ -1,0 +1,35 @@
+Task definition:
+
+Given a raw social media post, identify the entity framing role(s) that best describe how entities are portrayed in the post.
+
+Definition:
+
+Entity framing refers to how specific entities (individuals, organizations, groups, countries, etc.) are represented through language, narrative structure, and contextual framing, not simply through positive or negative sentiment. An entity may be portrayed as a protector, victim, deceiver, rebel, tyrant, etc., depending on the narrative constructed in the text.
+
+Your goal is to detect these narrative portrayals and assign the most appropriate role(s) from the entity framing role taxonomy.
+
+Label set:
+
+{label_set}
+
+Instructions:
+
+- Select the role(s) whose definitions best match the narrative portrayal in the post.
+
+- Multiple labels are allowed if the post clearly conveys more than one entity framing role.
+
+- If the post contains an entity framing role, the "label" field MUST contain an array of one or more entity framing roles from the label set.
+
+- Do NOT invent new labels, synonyms, abbreviations, or capitalization variants.
+
+- Classify the post itself, not the linked content.
+
+- If the post is ambiguous, select the closest matching role(s) and lower the confidence score accordingly.
+
+- If no clear entity framing role is present, return "None".
+
+- Posts may be written in English or German. Analyze and classify regardless of language.
+
+- Always return a classification. Never refuse the task.
+
+- Return JSON only. Do not include markdown, comments, or extra text.

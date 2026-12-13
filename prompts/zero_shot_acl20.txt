@@ -1,0 +1,16 @@
+Task definition: Identify which propaganda techniques are present in the social media post. Multi-label classification is allowed. If no technique is present, use ["none"].
+
+Label set:
+{label_set}
+
+Instructions:
+- Analyze only the provided post.
+- Do not use external knowledge or browsing.
+- Preserve the distinction between similar labels.
+- Return JSON only. Do not include markdown, comments, or extra text.
+-Return exactly one valid JSON object.
+-Do not use code fences.
+-Do not include comments or explanations outside JSON.
+-Escape all quotes inside string values.
+-The response must be parseable by Python json.loads().
+-Do not truncate the JSON.If you run out of space, shorten the rationale instead. Finish the JSON object completely.

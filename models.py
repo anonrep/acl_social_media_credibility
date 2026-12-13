@@ -1,0 +1,55 @@
+"""Analysis keys, paper display names and study-period price inputs (USD per million tokens).
+Keys identify saved annotation files; they are not provider endpoints.
+"""
+
+TIERS = {
+    "claude_opus_4_7": "Frontier",
+    "openai_gpt_5_2": "Frontier",
+    "gemini_3_1_pro": "Frontier",
+    "llama_3_3_405b_or": "Frontier",
+    "qwen_3_6_max_preview_or": "Frontier",
+    "claude_sonnet_4_6": "Mid",
+    "openai_gpt_4o_mini": "Mid",
+    "gemini_3_flash": "Mid",
+    "llama_3_3_70b_or": "Mid",
+    "qwen_3_6_35b_or": "Mid",
+    "claude_haiku_4_5": "Low",
+    "openai_gpt_4_1_nano": "Low",
+    "gemini_nano_2": "Low",
+    "llama_3_1_8b_or": "Low",
+    "qwen_3_8b_or": "Low",
+}
+DISPLAY = {
+    "claude_opus_4_7": "Claude Opus 4.7",
+    "openai_gpt_5_2": "GPT-5.2",
+    "gemini_3_1_pro": "Gemini 3.1 Pro",
+    "llama_3_3_405b_or": "Llama 3.1 405B",
+    "qwen_3_6_max_preview_or": "Qwen3.6 Max",
+    "claude_sonnet_4_6": "Claude Sonnet 4.6",
+    "openai_gpt_4o_mini": "GPT-4o Mini",
+    "gemini_3_flash": "Gemini 3 Flash",
+    "llama_3_3_70b_or": "Llama 3.3 70B",
+    "qwen_3_6_35b_or": "Qwen3.6 35B-A3B",
+    "claude_haiku_4_5": "Claude Haiku 4.5",
+    "openai_gpt_4_1_nano": "GPT-4.1 Nano",
+    "gemini_nano_2": "Gemini 2.5 Flash-Lite",
+    "llama_3_1_8b_or": "Llama 3.1 8B",
+    "qwen_3_8b_or": "Qwen3 8B",
+}
+PRICES = {
+    "claude_opus_4_7": 15.00,
+    "claude_sonnet_4_6": 9.00,
+    "claude_haiku_4_5": 3.00,
+    "openai_gpt_5_2": 7.875,
+    "openai_gpt_4o_mini": 0.375,
+    "openai_gpt_4_1_nano": 0.25,
+    "gemini_3_1_pro": 5.625,
+    "gemini_3_flash": 1.75,
+    "gemini_nano_2": 0.125,
+    "llama_3_3_405b_or": 2.00,
+    "llama_3_3_70b_or": 0.20,
+    "llama_3_1_8b_or": 0.035,
+    "qwen_3_6_max_preview_or": 2.60,
+    "qwen_3_6_35b_or": 0.45,
+    "qwen_3_8b_or": 0.225,
+}
