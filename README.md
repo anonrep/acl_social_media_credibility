@@ -57,6 +57,6 @@ Use 0 for absent and 1 for present. See `screening.flag` for the model annotatio
 
 ## Interpretation
 
-The screening procedure searches 448 subset/threshold rules within training folds. The factuality comparator ranks verdict categories by smoothed training-fold risk and reviews the same number of held-out posts, averaging across ties. Random review has expected recall equal to the review fraction. For a quick execution check only, use `python screening.py --part human --bootstrap 20 --repeats 2`. Use the defaults for inference.
+The screening procedure searches 500 subset/threshold rules within training folds. The factuality comparator ranks verdict categories by smoothed training-fold risk and reviews the same number of held-out posts, averaging across ties. Random review has expected recall equal to the review fraction. For a quick execution check only, use `python screening.py --part human --bootstrap 20 --repeats 2`. Use the defaults for inference.
 
 The selection analysis contrasts fixed indicators, selection on the entire sample and selection within training folds. The whole-sample selection is a diagnostic, not an out-of-sample estimate. The larger corpus has model labels only; its associations describe labeling patterns, not independently verified accuracy.
